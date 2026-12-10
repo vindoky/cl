@@ -292,3 +292,35 @@ If you are looking for:
 That is the work we do.",https://cl.linkedin.com/jobs/view/llm-engineer-remote-concepcion-at-blacksmith-agency-4498572932,2027-03-10,"2800,00 US$
  -
  3500,00 US$"
+"Associate GTM AI Engineer, Sales & Marketing (remote work, LATAM)",Full-time,Master's Degree,,"Gran Santiago, Región Metropolitana de Santiago, Chile",IT Services and IT Consulting,2026-12-05,2027-03-10,"Description We are looking for people who build with AI by default. As an Associate GTM AI Engineer, you will work directly with our Sales or Marketing leadership to find where AI changes how work gets done, then build it, ship it and get the team using it. You will report directly to the Chief Revenue Officer. About 70% of the role is building and 30% is helping colleagues adopt what you build. We are hiring for two positions: one partnered with Sales leadership and one partnered with Marketing leadership. Both are fully remote and work US business hours. Tux Care secures open source software from first install through end of life and beyond, for thousands of businesses worldwide. Its products include Secure Chain (verified, continuously patched open source packages), Endless Lifecycle Support (security patches for end-of-life operating systems, runtimes and applications), Kernel Care (rebootless Linux kernel patching), Lib Care (live patching for shared libraries such as glibc and Open SSL) and Tux Care Enterprise Support (long-term support for Alma Linux and Rocky Linux). In This Role, You Will Work with your partner leader in Sales or Marketing to find the highest-impact places for AI in their team's workflow, and agree on two or three priorities each quarter Build agents, skills and automations, mostly with Claude, such as lead routing and speed-to-lead, post-meeting CRM updates and follow-up drafts, finding calls that never got a follow-up, contract obligation tracking, renewal-risk and expansion alerts, and self-serve reporting Build human approval steps into everything you ship, so a person signs off on anything that changes customer data or goes to a customer When something breaks, fix the skill or workflow so it does not happen again, not only the single case Help teams adopt what you build: run office hours and 1: 1 sessions, write setup guides and create reusable skills Monitor, test and document the automations already running, and catch the ones that fail silently Test new AI tools and models and share what works with the team Maintain shared work in Git Lab and keep documentation up to date in Slite Work with Rev Ops, Sales, Marketing, Billing, Legal, the Hub Spot admin and data team, and Infra In Your First 90 Days, You Will Likely Ship A follow-up recovery agent that finds calls with no follow-up and drafts one for the owner to send A Hub Spot data-cleanup workflow where a person approves every merge or deletion A self-serve reporting skill that answers your partner leader's GTM questions without waiting on Rev Ops Requirements What we're looking for: Things you have built with AI tools that you can show us, such as projects, automations, agents or skills. Please include links or a short description with your application Hands-on experience with Claude Code, AI agents, skills, MCP or similar tools You understand the code you ship, even when an AI tool helped write it Basic scripting skills, for example in Python, and working knowledge of Git (Git Hub or Git Lab)Good judgment about what to automate and when a person should review the result Comfort working directly with senior leaders and explaining technical work to non-technical colleagues Interest in how B 2 B companies sell and market. Prior sales or marketing experience is not required English proficiency at B 2 level or above Availability to work US business hours Nice To Have Familiarity with Hub Spot or another CRMExperience with Looker, Jira, Slite, Obsidian or Google Workspace Experience with sales or marketing tools, such as sequencing, enrichment or marketing automation How We Hire A review of the AI projects you share with your application A practical build exercise based on a real GTM problem, done as a take-home or a live session Conversations with the Chief Revenue Officer and the Sales or Marketing leader you would partner with Benefits What's in it for you? A focus on professional development. Interesting and challenging projects. Fully remote work with flexible working hours, that allows you to schedule your day and work from any location worldwide. Paid 24 days of vacation per year, 10 days of national holidays, and unlimited sick leaves. Compensation for private medical insurance. Co-working and gym/sports reimbursement. Budget for education. The opportunity to receive a reward for the most innovative idea that the company can patent. By applying for this position, you consent to the processing of your personal data as described in our Privacy Policy (https://tuxcare. com/privacy-policies-hub/candidate-privacy-notice/), which provides detailed information on how we maintain and handle your data.",https://tuxcare.com/privacy-policies-hub/candidate-privacy-notice/,https://www.linkedin.com/company/tuxcare,TuxCare,https://media.licdn.com/dms/image/v2/D4E0BAQGOOpzoJTRwCw/company-logo_200_200/company-logo_200_200/0/1735832064715/tuxcare_logo?e=2147483647&v=beta&t=8MGLboJ5RLFTc46K-yt3VHma8ACp2h4KQD1tRnVmgDs,IT Services and IT Consulting,,Public Company,https://tuxcare.com/social-media/,"Palo Alto, California","TuxCare helps organizations run open-source software safely, securely, and without interruption.
+We deliver rebootless vulnerability patching, compliance-ready Linux security, vulnerability intelligence, and long-term security for out-of-support runtimes, libraries, applications, and Linux distributions – protecting and ensuring consistent performance for enterprises that depend on open-source technologies.
+ 
+Solutions for Linux & Infrastructure
+ 
+✅ TuxCare Enterprise Support (TES) for AlmaLinux & Rocky Linux
+✅ Rebootless kernel & userspace patching
+✅ FIPS-validated crypto modules & compliance workflows
+ 
+Solutions for Runtimes, Libraries & Apps
+ 
+✅ Endless Lifecycle Support (ELS) for EOL Open-Source Software
+✅ Java, JS, Python & PHP ecosystem coverage
+✅ Transitive dependency patching
+✅ Long-term support for Spring®, Tomcat, Jetty, Kafka, AngularJS, Vue, Node.js, Django, Flask, and more
+ 
+Solutions for Vulnerability Management
+ 
+✅ TuxCare Radar: CVE scanning & analytics without clutter or false positives
+✅ Deep OS/runtime/library visibility
+✅ Exportable audit-ready security reports
+ 
+Built for Gov, Finance, Healthcare, HPC, and other highly-regulated industries
+ 
+✅ Zero-downtime updates
+✅ FedRAMP/FIPS/STIG-aligned
+✅ Multi-cloud, multi-distro, multi-language stack support
+✅ No vendor lock-in
+ 
+🔗 Learn more at tuxcare.com",https://cl.linkedin.com/jobs/view/associate-gtm-ai-engineer-sales-marketing-remote-work-latam-at-tuxcare-4496131510,2027-03-10,"2500,00 US$
+ -
+ 3000,00 US$"
